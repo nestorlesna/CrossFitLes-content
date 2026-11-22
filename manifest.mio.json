@@ -1,19 +1,19 @@
 {
   "app": "FitLesUY Session Tracker",
   "format": 1,
-  "contentVersion": 8,
-  "publishedAt": "2026-11-19 00:27:20",
-  "contentHash": "13941b35eea422",
+  "contentVersion": 9,
+  "publishedAt": "2026-11-22 01:16:21",
+  "contentHash": "035adf2d77ea2b",
   "counts": {
-    "exercises": 347,
-    "classes": 136,
+    "exercises": 349,
+    "classes": 137,
     "plans": 0,
     "challenges": 9
   },
   "files": [
     {
       "path": "content/content.mio.json",
-      "size": 5913590
+      "size": 5983406
     }
   ],
   "classKeys": [
@@ -62,6 +62,7 @@
     "c58f2bda-dfa5-4e5f-976f-84d7459a4686",
     "1001748f-0db3-4e4d-b3be-d780390d3d12",
     "5d844dd1-6728-4f6a-9538-bc67a14c7363",
+    "a6aa3c32-7127-43aa-8b98-270b88833b72",
     "10ef0d28-5749-43bc-ab15-b9dfe3103a5c",
     "bfcbe2c1-1fb7-4d48-8786-57cda9ab38a0",
     "fcb54630-5376-405a-8485-456dc00eda84",

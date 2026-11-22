@@ -1,8 +1,8 @@
 {
   "app": "FitLesUY Session Tracker",
   "format": 1,
-  "contentVersion": 16,
-  "publishedAt": "2026-11-19 00:27:20",
+  "contentVersion": 17,
+  "publishedAt": "2026-11-22 01:16:21",
   "catalogs": {
     "muscle_group": [
       {
@@ -1169,6 +1169,74 @@
       "image": {
         "path": "/img/exercises/hip-90-90-rotation.svg",
         "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMjAgMjQwIj4NCiAgPHN0eWxlPg0KICAgIC5mMXthbmltYXRpb246c2gxIDRzIGxpbmVhciBpbmZpbml0ZX0uZjJ7YW5pbWF0aW9uOnNoMiA0cyBsaW5lYXIgaW5maW5pdGV9LmYze2FuaW1hdGlvbjpzaDMgNHMgbGluZWFyIGluZmluaXRlfQ0KICAgIEBrZXlmcmFtZXMgc2gxezAlLDI3JXtvcGFjaXR5OjF9MzMlLDkwJXtvcGFjaXR5OjB9MTAwJXtvcGFjaXR5OjF9fQ0KICAgIEBrZXlmcmFtZXMgc2gyezAlLDMzJXtvcGFjaXR5OjB9NDAlLDYwJXtvcGFjaXR5OjF9NjYlLDEwMCV7b3BhY2l0eTowfX0NCiAgICBAa2V5ZnJhbWVzIHNoM3swJSw2NiV7b3BhY2l0eTowfTcyJSw5MyV7b3BhY2l0eToxfTEwMCV7b3BhY2l0eTowfX0NCiAgPC9zdHlsZT4NCiAgPHJlY3Qgd2lkdGg9IjIyMCIgaGVpZ2h0PSIyNDAiIGZpbGw9IiMxMTE4MjciIHJ4PSIxMiIvPg0KICA8bGluZSB4MT0iMjAiIHkxPSIyMTgiIHgyPSIyMDAiIHkyPSIyMTgiIHN0cm9rZT0iIzM3NDE1MSIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4NCiAgPHRleHQgeD0iMTEwIiB5PSIyMzMiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJ1aS1zYW5zLXNlcmlmLHN5c3RlbS11aSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjgiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiM0NzU1NjkiIGxldHRlci1zcGFjaW5nPSIxIj45MC85MCBISVAgUk9UQVRJT048L3RleHQ+DQogIDwhLS0gRnJhbWUgMTogU2VhdGVkLCByaWdodCBsZWcgZm9yd2FyZCwgbGVmdCBsZWcgdG8gc2lkZSAtLT4NCiAgPGcgY2xhc3M9ImYxIj4NCiAgICA8Y2lyY2xlIGN4PSIxMTAiIGN5PSI0OCIgcj0iMTIiIGZpbGw9IiM5NGEzYjgiLz4NCiAgICA8ZyBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBmaWxsPSJub25lIj4NCiAgICAgIDwhLS0gVG9yc28gc2l0dGluZyAtLT4NCiAgICAgIDxsaW5lIHgxPSIxMTAiIHkxPSI2MCIgeDI9IjExMCIgeTI9IjEzMCIvPg0KICAgICAgPGxpbmUgeDE9Ijg4IiB5MT0iNzQiIHgyPSIxMzIiIHkyPSI3NCIvPg0KICAgICAgPCEtLSBBcm1zIHJlc3Rpbmcgb24ga25lZXMgLS0+DQogICAgICA8bGluZSB4MT0iODgiIHkxPSI3NCIgeDI9Ijk2IiB5Mj0iMTA2Ii8+DQogICAgICA8bGluZSB4MT0iMTMyIiB5MT0iNzQiIHgyPSIxNDAiIHkyPSIxNDAiLz4NCiAgICAgIDwhLS0gSGlwcyBzaXR0aW5nIG9uIGZsb29yIC0tPg0KICAgICAgPCEtLSBSaWdodCBsZWcgZm9yd2FyZCAoZG93bikgLS0+DQogICAgICA8bGluZSB4MT0iMTE2IiB5MT0iMTMwIiB4Mj0iMTE4IiB5Mj0iMTc1Ii8+DQogICAgICA8bGluZSB4MT0iMTE4IiB5MT0iMTc1IiB4Mj0iMTIwIiB5Mj0iMjE4Ii8+DQogICAgICA8IS0tIExlZnQgbGVnIHRvIHNpZGUgKGxlZnQpIC0tPg0KICAgICAgPGxpbmUgeDE9IjEwNCIgeTE9IjEzMCIgeDI9IjcwIiB5Mj0iMTQ4Ii8+DQogICAgICA8bGluZSB4MT0iNzAiIHkxPSIxNDgiIHgyPSI1MCIgeTI9IjE4MCIvPg0KICAgIDwvZz4NCiAgICA8Y2lyY2xlIGN4PSIxMTgiIGN5PSIxNzUiIHI9IjQiIGZpbGw9IiM2NDc0OGIiLz4NCiAgICA8Y2lyY2xlIGN4PSI3MCIgY3k9IjE0OCIgcj0iNCIgZmlsbD0iIzY0NzQ4YiIvPg0KICA8L2c+DQogIDwhLS0gRnJhbWUgMjogVHJhbnNpdGlvbmluZyAodG9yc28gcm90YXRpbmcpIC0tPg0KICA8ZyBjbGFzcz0iZjIiPg0KICAgIDxjaXJjbGUgY3g9IjExMCIgY3k9IjQ0IiByPSIxMiIgZmlsbD0iIzk0YTNiOCIvPg0KICAgIDxnIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI1IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGZpbGw9Im5vbmUiPg0KICAgICAgPCEtLSBUb3JzbyB0aWx0aW5nIC0tPg0KICAgICAgPGxpbmUgeDE9IjExMCIgeTE9IjU2IiB4Mj0iMTEyIiB5Mj0iMTI4Ii8+DQogICAgICA8bGluZSB4MT0iODgiIHkxPSI3MCIgeDI9IjEzNiIgeTI9IjcyIi8+DQogICAgICA8bGluZSB4MT0iODgiIHkxPSI3MCIgeDI9IjgwIiB5Mj0iMTA0Ii8+DQogICAgICA8bGluZSB4MT0iMTM2IiB5MT0iNzIiIHgyPSIxNTAiIHkyPSIxMDAiLz4NCiAgICAgIDwhLS0gTGVncyBpbiB0cmFuc2l0aW9uIC0tPg0KICAgICAgPGxpbmUgeDE9IjExNiIgeTE9IjEyOCIgeDI9IjEzOCIgeTI9IjE2OCIvPg0KICAgICAgPGxpbmUgeDE9IjEzOCIgeTE9IjE2OCIgeDI9IjE1NSIgeTI9IjIwMCIvPg0KICAgICAgPGxpbmUgeDE9IjEwOCIgeTE9IjEyOCIgeDI9IjgyIiB5Mj0iMTUyIi8+DQogICAgICA8bGluZSB4MT0iODIiIHkxPSIxNTIiIHgyPSI2NSIgeTI9IjE4NCIvPg0KICAgIDwvZz4NCiAgICA8Y2lyY2xlIGN4PSIxMzgiIGN5PSIxNjgiIHI9IjQiIGZpbGw9IiM2NDc0OGIiLz4NCiAgICA8Y2lyY2xlIGN4PSI4MiIgY3k9IjE1MiIgcj0iNCIgZmlsbD0iIzY0NzQ4YiIvPg0KICA8L2c+DQogIDwhLS0gRnJhbWUgMzogU2VhdGVkIG90aGVyIHNpZGUgLSBsZWZ0IGxlZyBmb3J3YXJkLCByaWdodCBsZWcgdG8gc2lkZSAtLT4NCiAgPGcgY2xhc3M9ImYzIj4NCiAgICA8Y2lyY2xlIGN4PSIxMTAiIGN5PSI0OCIgcj0iMTIiIGZpbGw9IiM5NGEzYjgiLz4NCiAgICA8ZyBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBmaWxsPSJub25lIj4NCiAgICAgIDwhLS0gVG9yc28gc2l0dGluZyAtLT4NCiAgICAgIDxsaW5lIHgxPSIxMTAiIHkxPSI2MCIgeDI9IjExMCIgeTI9IjEzMCIvPg0KICAgICAgPGxpbmUgeDE9Ijg4IiB5MT0iNzQiIHgyPSIxMzIiIHkyPSI3NCIvPg0KICAgICAgPCEtLSBBcm1zIC0tPg0KICAgICAgPGxpbmUgeDE9IjEzMiIgeTE9Ijc0IiB4Mj0iMTI0IiB5Mj0iMTA2Ii8+DQogICAgICA8bGluZSB4MT0iODgiIHkxPSI3NCIgeDI9IjgwIiB5Mj0iMTQwIi8+DQogICAgICA8IS0tIExlZnQgbGVnIGZvcndhcmQgKGRvd24pIC0tPg0KICAgICAgPGxpbmUgeDE9IjEwNCIgeTE9IjEzMCIgeDI9IjEwMiIgeTI9IjE3NSIvPg0KICAgICAgPGxpbmUgeDE9IjEwMiIgeTE9IjE3NSIgeDI9IjEwMCIgeTI9IjIxOCIvPg0KICAgICAgPCEtLSBSaWdodCBsZWcgdG8gc2lkZSAocmlnaHQpIC0tPg0KICAgICAgPGxpbmUgeDE9IjExNiIgeTE9IjEzMCIgeDI9IjE1MCIgeTI9IjE0OCIvPg0KICAgICAgPGxpbmUgeDE9IjE1MCIgeTE9IjE0OCIgeDI9IjE3MCIgeTI9IjE4MCIvPg0KICAgIDwvZz4NCiAgICA8Y2lyY2xlIGN4PSIxMDIiIGN5PSIxNzUiIHI9IjQiIGZpbGw9IiM2NDc0OGIiLz4NCiAgICA8Y2lyY2xlIGN4PSIxNTAiIGN5PSIxNDgiIHI9IjQiIGZpbGw9IiM2NDc0OGIiLz4NCiAgPC9nPg0KPC9zdmc+DQo="
+      }
+    },
+    {
+      "key": "ef27bcc2-a4b4-4bc3-bfb8-5daea1bb05c5",
+      "hash": "1cee5ac847ecf5",
+      "row": {
+        "name": "90/90 Hip Switch with Lift",
+        "description": "Sentado en el piso en posición 90/90 (una pierna adelante y la otra al costado, las dos rodillas a 90°), pasar las rodillas al otro lado rotando la cadera y, al llegar, despegar del piso la pierna de atrás (rodilla y pie juntos) con rotación interna de cadera. Volver a cambiar de lado y repetir.",
+        "technical_notes": "Torso alto y sin apoyar las manos atrás; si cuesta, apoyar sólo las yemas de los dedos. El giro sale de la cadera, no de la zona lumbar. En el lift la rodilla y el pie de la pierna de atrás suben juntos manteniendo el ángulo de 90°: sostener 1-2 segundos arriba y bajar con control. Movimiento lento, sin impulso.",
+        "difficulty_level_id": "2c3e4b22-a93b-4350-bbcf-dc10a2d75ca0",
+        "primary_muscle_group_id": "6d6af2af-8f29-42ea-bcfe-8ddcff28472b",
+        "video_path": "https://www.youtube.com/shorts/PaAsDR0jyPQ",
+        "is_compound": 0,
+        "is_active": 1,
+        "video_long_path": "https://www.youtube.com/watch?v=2HtGlr4wW2s",
+        "image_url": "/img/exercises/90-90-hip-switch-with-lift.svg",
+        "met_value": 7
+      },
+      "relations": {
+        "muscle_groups": [
+          {
+            "muscle_group_id": "604cb2e3-7b01-467d-87c7-b1321db9364c",
+            "is_primary": 0
+          },
+          {
+            "muscle_group_id": "6d6af2af-8f29-42ea-bcfe-8ddcff28472b",
+            "is_primary": 1
+          },
+          {
+            "muscle_group_id": "9ebc9099-6c5f-4841-8c79-0e63d89e5d14",
+            "is_primary": 0
+          },
+          {
+            "muscle_group_id": "cbe3b11a-330b-4325-bee9-fe3f1c1bd068",
+            "is_primary": 0
+          }
+        ],
+        "equipment": [],
+        "section_types": [
+          {
+            "section_type_id": "c5bb04f8-0779-4642-8244-a460df5b74a1"
+          },
+          {
+            "section_type_id": "e1a30990-b84c-423a-a73b-194925fb1606"
+          }
+        ],
+        "units": [
+          {
+            "measurement_unit_id": "30943e5f-5751-47e0-971f-00ae11a56ee4",
+            "is_default": 1
+          },
+          {
+            "measurement_unit_id": "e8e11d96-a0ec-488b-b58f-296bd5e0b329",
+            "is_default": 0
+          }
+        ],
+        "tags": [
+          {
+            "tag_id": "39ea2606-3fa2-4506-b0f1-2ff9e0a8b4be"
+          },
+          {
+            "tag_id": "799ed0e6-114e-4307-83a7-1e0a0713f064"
+          }
+        ]
+      },
+      "image": {
+        "path": "/img/exercises/90-90-hip-switch-with-lift.svg",
+        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMDAgMjMwIj4KICA8c3R5bGU+CiAgICAuZjF7YW5pbWF0aW9uOnNoMSA3LjhzIGxpbmVhciBpbmZpbml0ZX0uZjJ7YW5pbWF0aW9uOnNoMiA3LjhzIGxpbmVhciBpbmZpbml0ZX0uZjN7YW5pbWF0aW9uOnNoMyA3LjhzIGxpbmVhciBpbmZpbml0ZX0uZjR7YW5pbWF0aW9uOnNoNCA3LjhzIGxpbmVhciBpbmZpbml0ZX0uZjV7YW5pbWF0aW9uOnNoNSA3LjhzIGxpbmVhciBpbmZpbml0ZX0uZjZ7YW5pbWF0aW9uOnNoNiA3LjhzIGxpbmVhciBpbmZpbml0ZX0KICAgIEBrZXlmcmFtZXMgc2gxezAlLDEzLjMle29wYWNpdHk6MX0xNi43JSw5Ni43JXtvcGFjaXR5OjB9MTAwJXtvcGFjaXR5OjF9fQogICAgQGtleWZyYW1lcyBzaDJ7MCUsMTYuNyV7b3BhY2l0eTowfTIwJSwzMCV7b3BhY2l0eToxfTMzLjMlLDEwMCV7b3BhY2l0eTowfX0KICAgIEBrZXlmcmFtZXMgc2gzezAlLDMzLjMle29wYWNpdHk6MH0zNi43JSw0Ni43JXtvcGFjaXR5OjF9NTAlLDEwMCV7b3BhY2l0eTowfX0KICAgIEBrZXlmcmFtZXMgc2g0ezAlLDUwJXtvcGFjaXR5OjB9NTMuMyUsNjMuMyV7b3BhY2l0eToxfTY2LjclLDEwMCV7b3BhY2l0eTowfX0KICAgIEBrZXlmcmFtZXMgc2g1ezAlLDY2Ljcle29wYWNpdHk6MH03MCUsODAle29wYWNpdHk6MX04My4zJSwxMDAle29wYWNpdHk6MH19CiAgICBAa2V5ZnJhbWVzIHNoNnswJSw4My4zJXtvcGFjaXR5OjB9ODYuNyUsOTYuNyV7b3BhY2l0eToxfTEwMCUsMTAwJXtvcGFjaXR5OjB9fQogIDwvc3R5bGU+CiAgPHJlY3Qgd2lkdGg9IjIwMCIgaGVpZ2h0PSIyMzAiIGZpbGw9IiMxMTE4MjciIHJ4PSIxMiIvPgogIDxsaW5lIHgxPSIzMCIgeTE9IjIxMCIgeDI9IjE3MCIgeTI9IjIxMCIgc3Ryb2tlPSIjMzc0MTUxIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDx0ZXh0IHg9IjEwMCIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0idWktc2Fucy1zZXJpZixzeXN0ZW0tdWksc2Fucy1zZXJpZiIgZm9udC1zaXplPSI5IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjNDc1NTY5IiBsZXR0ZXItc3BhY2luZz0iMSI+OTAvOTAgSElQIFNXSVRDSCBMSUZUPC90ZXh0PgogIDwhLS0gRnJhbWUgMTogOTAvOTAgaGFjaWEgbGEgaXpxdWllcmRhIC0tPgogIDxnIGNsYXNzPSJmMSI+PGNpcmNsZSBjeD0iOTIuOCIgY3k9IjExNiIgcj0iMTIiIGZpbGw9IiM5NGEzYjgiLz48ZyBzdHJva2Utd2lkdGg9IjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZmlsbD0ibm9uZSI+PGxpbmUgeDE9Ijg5IiB5MT0iMTk0IiB4Mj0iMTExIiB5Mj0iMTk0IiBzdHJva2U9IiM5NGEzYjgiLz48bGluZSB4MT0iOTciIHkxPSIxOTQiIHgyPSI5NCIgeTI9IjEzNCIgc3Ryb2tlPSIjOTRhM2I4Ii8+PGxpbmUgeDE9IjgwIiB5MT0iMTM4IiB4Mj0iMTA4IiB5Mj0iMTM4IiBzdHJva2U9IiM5NGEzYjgiLz48bGluZSB4MT0iODAiIHkxPSIxMzgiIHgyPSI3NiIgeTI9IjE1OCIgc3Ryb2tlPSIjNjQ3NDhiIi8+PGxpbmUgeDE9Ijc2IiB5MT0iMTU4IiB4Mj0iOTAiIHkyPSIxNTAiIHN0cm9rZT0iIzY0NzQ4YiIvPjxsaW5lIHgxPSIxMDgiIHkxPSIxMzgiIHgyPSIxMTIiIHkyPSIxNTgiIHN0cm9rZT0iIzY0NzQ4YiIvPjxsaW5lIHgxPSIxMTIiIHkxPSIxNTgiIHgyPSI5OCIgeTI9IjE1MCIgc3Ryb2tlPSIjNjQ3NDhiIi8+PGxpbmUgeDE9Ijg5IiB5MT0iMTk0IiB4Mj0iNDQiIHkyPSIxOTgiIHN0cm9rZT0iIzk0YTNiOCIvPjxsaW5lIHgxPSI0NCIgeTE9IjE5OCIgeDI9IjcwIiB5Mj0iMjA1IiBzdHJva2U9IiM5NGEzYjgiLz48bGluZSB4MT0iMTExIiB5MT0iMTk0IiB4Mj0iMTAwIiB5Mj0iMjAxIiBzdHJva2U9IiM5NGEzYjgiLz48bGluZSB4MT0iMTAwIiB5MT0iMjAxIiB4Mj0iMTQwIiB5Mj0iMjA1IiBzdHJva2U9IiM5NGEzYjgiLz48L2c+PGNpcmNsZSBjeD0iNDQiIGN5PSIxOTgiIHI9IjQiIGZpbGw9IiM2NDc0OGIiLz48Y2lyY2xlIGN4PSIxMDAiIGN5PSIyMDEiIHI9IjQiIGZpbGw9IiM2NDc0OGIiLz48Y2lyY2xlIGN4PSI3NiIgY3k9IjE1OCIgcj0iNCIgZmlsbD0iIzQ3NTU2OSIvPjxjaXJjbGUgY3g9IjExMiIgY3k9IjE1OCIgcj0iNCIgZmlsbD0iIzQ3NTU2OSIvPjwvZz4KICA8IS0tIEZyYW1lIDI6IGxldmFudGEgbGEgcGllcm5hIGRlIGF0csOhcyAocm90YWNpw7NuIGludGVybmEpIC0tPgogIDxnIGNsYXNzPSJmMiI+PGNpcmNsZSBjeD0iODUuNiIgY3k9IjExNiIgcj0iMTIiIGZpbGw9IiM5NGEzYjgiLz48ZyBzdHJva2Utd2lkdGg9IjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZmlsbD0ibm9uZSI+PGxpbmUgeDE9Ijg5IiB5MT0iMTk0IiB4Mj0iMTExIiB5Mj0iMTk0IiBzdHJva2U9IiM5NGEzYjgiLz48bGluZSB4MT0iOTQiIHkxPSIxOTQiIHgyPSI4OCIgeTI9IjEzNCIgc3Ryb2tlPSIjOTRhM2I4Ii8+PGxpbmUgeDE9Ijc0IiB5MT0iMTM4IiB4Mj0iMTAyIiB5Mj0iMTM4IiBzdHJva2U9IiM5NGEzYjgiLz48bGluZSB4MT0iNzQiIHkxPSIxMzgiIHgyPSI3MCIgeTI9IjE1OCIgc3Ryb2tlPSIjNjQ3NDhiIi8+PGxpbmUgeDE9IjcwIiB5MT0iMTU4IiB4Mj0iODQiIHkyPSIxNTAiIHN0cm9rZT0iIzY0NzQ4YiIvPjxsaW5lIHgxPSIxMDIiIHkxPSIxMzgiIHgyPSIxMDYiIHkyPSIxNTgiIHN0cm9rZT0iIzY0NzQ4YiIvPjxsaW5lIHgxPSIxMDYiIHkxPSIxNTgiIHgyPSI5MiIgeTI9IjE1MCIgc3Ryb2tlPSIjNjQ3NDhiIi8+PGxpbmUgeDE9Ijg5IiB5MT0iMTk0IiB4Mj0iNDQiIHkyPSIxOTgiIHN0cm9rZT0iIzk0YTNiOCIvPjxsaW5lIHgxPSI0NCIgeTE9IjE5OCIgeDI9IjcwIiB5Mj0iMjA1IiBzdHJva2U9IiM5NGEzYjgiLz48bGluZSB4MT0iMTExIiB5MT0iMTk0IiB4Mj0iMTA2IiB5Mj0iMTg2IiBzdHJva2U9IiM5NGEzYjgiLz48bGluZSB4MT0iMTA2IiB5MT0iMTg2IiB4Mj0iMTQ0IiB5Mj0iMTcyIiBzdHJva2U9IiM5NGEzYjgiLz48L2c+PGNpcmNsZSBjeD0iNDQiIGN5PSIxOTgiIHI9IjQiIGZpbGw9IiM2NDc0OGIiLz48Y2lyY2xlIGN4PSIxMDYiIGN5PSIxODYiIHI9IjQiIGZpbGw9IiM2NDc0OGIiLz48Y2lyY2xlIGN4PSI3MCIgY3k9IjE1OCIgcj0iNCIgZmlsbD0iIzQ3NTU2OSIvPjxjaXJjbGUgY3g9IjEwNiIgY3k9IjE1OCIgcj0iNCIgZmlsbD0iIzQ3NTU2OSIvPjxnIHN0cm9rZT0iI2Y1OWUwYiIgc3Ryb2tlLXdpZHRoPSIyLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgZmlsbD0ibm9uZSI+PGxpbmUgeDE9IjE1OCIgeTE9IjE4MiIgeDI9IjE1OCIgeTI9IjE2OCIvPjxwb2x5bGluZSBwb2ludHM9IjE1MywxNzQgMTU4LDE2OCAxNjMsMTc0Ii8+PC9nPjwvZz4KICA8IS0tIEZyYW1lIDM6IHJvZGlsbGFzIGFycmliYSwgcGllcyBhcG95YWRvcyAtLT4KICA8ZyBjbGFzcz0iZjMiPjxjaXJjbGUgY3g9IjEwMCIgY3k9IjExNiIgcj0iMTIiIGZpbGw9IiM5NGEzYjgiLz48ZyBzdHJva2Utd2lkdGg9IjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZmlsbD0ibm9uZSI+PGxpbmUgeDE9Ijg5IiB5MT0iMTk0IiB4Mj0iMTExIiB5Mj0iMTk0IiBzdHJva2U9IiM5NGEzYjgiLz48bGluZSB4MT0iMTAwIiB5MT0iMTk0IiB4Mj0iMTAwIiB5Mj0iMTM0IiBzdHJva2U9IiM5NGEzYjgiLz48bGluZSB4MT0iODYiIHkxPSIxMzgiIHgyPSIxMTQiIHkyPSIxMzgiIHN0cm9rZT0iIzk0YTNiOCIvPjxsaW5lIHgxPSI4NiIgeTE9IjEzOCIgeDI9IjgyIiB5Mj0iMTU4IiBzdHJva2U9IiM2NDc0OGIiLz48bGluZSB4MT0iODIiIHkxPSIxNTgiIHgyPSI5NiIgeTI9IjE1MCIgc3Ryb2tlPSIjNjQ3NDhiIi8+PGxpbmUgeDE9IjExNCIgeTE9IjEzOCIgeDI9IjExOCIgeTI9IjE1OCIgc3Ryb2tlPSIjNjQ3NDhiIi8+PGxpbmUgeDE9IjExOCIgeTE9IjE1OCIgeDI9IjEwNCIgeTI9IjE1MCIgc3Ryb2tlPSIjNjQ3NDhiIi8+PGxpbmUgeDE9Ijg5IiB5MT0iMTk0IiB4Mj0iNzIiIHkyPSIxNTAiIHN0cm9rZT0iIzk0YTNiOCIvPjxsaW5lIHgxPSI3MiIgeTE9IjE1MCIgeDI9IjYyIiB5Mj0iMjA1IiBzdHJva2U9IiM5NGEzYjgiLz48bGluZSB4MT0iMTExIiB5MT0iMTk0IiB4Mj0iMTI4IiB5Mj0iMTUwIiBzdHJva2U9IiM5NGEzYjgiLz48bGluZSB4MT0iMTI4IiB5MT0iMTUwIiB4Mj0iMTM4IiB5Mj0iMjA1IiBzdHJva2U9IiM5NGEzYjgiLz48L2c+PGNpcmNsZSBjeD0iNzIiIGN5PSIxNTAiIHI9IjQiIGZpbGw9IiM2NDc0OGIiLz48Y2lyY2xlIGN4PSIxMjgiIGN5PSIxNTAiIHI9IjQiIGZpbGw9IiM2NDc0OGIiLz48Y2lyY2xlIGN4PSI4MiIgY3k9IjE1OCIgcj0iNCIgZmlsbD0iIzQ3NTU2OSIvPjxjaXJjbGUgY3g9IjExOCIgY3k9IjE1OCIgcj0iNCIgZmlsbD0iIzQ3NTU2OSIvPjwvZz4KICA8IS0tIEZyYW1lIDQ6IDkwLzkwIGhhY2lhIGxhIGRlcmVjaGEgLS0+CiAgPGcgY2xhc3M9ImY0Ij48Y2lyY2xlIGN4PSIxMDcuMiIgY3k9IjExNiIgcj0iMTIiIGZpbGw9IiM5NGEzYjgiLz48ZyBzdHJva2Utd2lkdGg9IjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZmlsbD0ibm9uZSI+PGxpbmUgeDE9Ijg5IiB5MT0iMTk0IiB4Mj0iMTExIiB5Mj0iMTk0IiBzdHJva2U9IiM5NGEzYjgiLz48bGluZSB4MT0iMTAzIiB5MT0iMTk0IiB4Mj0iMTA2IiB5Mj0iMTM0IiBzdHJva2U9IiM5NGEzYjgiLz48bGluZSB4MT0iOTIiIHkxPSIxMzgiIHgyPSIxMjAiIHkyPSIxMzgiIHN0cm9rZT0iIzk0YTNiOCIvPjxsaW5lIHgxPSI5MiIgeTE9IjEzOCIgeDI9Ijg4IiB5Mj0iMTU4IiBzdHJva2U9IiM2NDc0OGIiLz48bGluZSB4MT0iODgiIHkxPSIxNTgiIHgyPSIxMDIiIHkyPSIxNTAiIHN0cm9rZT0iIzY0NzQ4YiIvPjxsaW5lIHgxPSIxMjAiIHkxPSIxMzgiIHgyPSIxMjQiIHkyPSIxNTgiIHN0cm9rZT0iIzY0NzQ4YiIvPjxsaW5lIHgxPSIxMjQiIHkxPSIxNTgiIHgyPSIxMTAiIHkyPSIxNTAiIHN0cm9rZT0iIzY0NzQ4YiIvPjxsaW5lIHgxPSI4OSIgeTE9IjE5NCIgeDI9IjEwMCIgeTI9IjIwMSIgc3Ryb2tlPSIjOTRhM2I4Ii8+PGxpbmUgeDE9IjEwMCIgeTE9IjIwMSIgeDI9IjYwIiB5Mj0iMjA1IiBzdHJva2U9IiM5NGEzYjgiLz48bGluZSB4MT0iMTExIiB5MT0iMTk0IiB4Mj0iMTU2IiB5Mj0iMTk4IiBzdHJva2U9IiM5NGEzYjgiLz48bGluZSB4MT0iMTU2IiB5MT0iMTk4IiB4Mj0iMTMwIiB5Mj0iMjA1IiBzdHJva2U9IiM5NGEzYjgiLz48L2c+PGNpcmNsZSBjeD0iMTAwIiBjeT0iMjAxIiByPSI0IiBmaWxsPSIjNjQ3NDhiIi8+PGNpcmNsZSBjeD0iMTU2IiBjeT0iMTk4IiByPSI0IiBmaWxsPSIjNjQ3NDhiIi8+PGNpcmNsZSBjeD0iODgiIGN5PSIxNTgiIHI9IjQiIGZpbGw9IiM0NzU1NjkiLz48Y2lyY2xlIGN4PSIxMjQiIGN5PSIxNTgiIHI9IjQiIGZpbGw9IiM0NzU1NjkiLz48L2c+CiAgPCEtLSBGcmFtZSA1OiBsZXZhbnRhIGxhIHBpZXJuYSBkZSBhdHLDoXMgKHJvdGFjacOzbiBpbnRlcm5hKSAtLT4KICA8ZyBjbGFzcz0iZjUiPjxjaXJjbGUgY3g9IjExNC40IiBjeT0iMTE2IiByPSIxMiIgZmlsbD0iIzk0YTNiOCIvPjxnIHN0cm9rZS13aWR0aD0iNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBmaWxsPSJub25lIj48bGluZSB4MT0iODkiIHkxPSIxOTQiIHgyPSIxMTEiIHkyPSIxOTQiIHN0cm9rZT0iIzk0YTNiOCIvPjxsaW5lIHgxPSIxMDYiIHkxPSIxOTQiIHgyPSIxMTIiIHkyPSIxMzQiIHN0cm9rZT0iIzk0YTNiOCIvPjxsaW5lIHgxPSI5OCIgeTE9IjEzOCIgeDI9IjEyNiIgeTI9IjEzOCIgc3Ryb2tlPSIjOTRhM2I4Ii8+PGxpbmUgeDE9Ijk4IiB5MT0iMTM4IiB4Mj0iOTQiIHkyPSIxNTgiIHN0cm9rZT0iIzY0NzQ4YiIvPjxsaW5lIHgxPSI5NCIgeTE9IjE1OCIgeDI9IjEwOCIgeTI9IjE1MCIgc3Ryb2tlPSIjNjQ3NDhiIi8+PGxpbmUgeDE9IjEyNiIgeTE9IjEzOCIgeDI9IjEzMCIgeTI9IjE1OCIgc3Ryb2tlPSIjNjQ3NDhiIi8+PGxpbmUgeDE9IjEzMCIgeTE9IjE1OCIgeDI9IjExNiIgeTI9IjE1MCIgc3Ryb2tlPSIjNjQ3NDhiIi8+PGxpbmUgeDE9Ijg5IiB5MT0iMTk0IiB4Mj0iOTQiIHkyPSIxODYiIHN0cm9rZT0iIzk0YTNiOCIvPjxsaW5lIHgxPSI5NCIgeTE9IjE4NiIgeDI9IjU2IiB5Mj0iMTcyIiBzdHJva2U9IiM5NGEzYjgiLz48bGluZSB4MT0iMTExIiB5MT0iMTk0IiB4Mj0iMTU2IiB5Mj0iMTk4IiBzdHJva2U9IiM5NGEzYjgiLz48bGluZSB4MT0iMTU2IiB5MT0iMTk4IiB4Mj0iMTMwIiB5Mj0iMjA1IiBzdHJva2U9IiM5NGEzYjgiLz48L2c+PGNpcmNsZSBjeD0iOTQiIGN5PSIxODYiIHI9IjQiIGZpbGw9IiM2NDc0OGIiLz48Y2lyY2xlIGN4PSIxNTYiIGN5PSIxOTgiIHI9IjQiIGZpbGw9IiM2NDc0OGIiLz48Y2lyY2xlIGN4PSI5NCIgY3k9IjE1OCIgcj0iNCIgZmlsbD0iIzQ3NTU2OSIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjE1OCIgcj0iNCIgZmlsbD0iIzQ3NTU2OSIvPjxnIHN0cm9rZT0iI2Y1OWUwYiIgc3Ryb2tlLXdpZHRoPSIyLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgZmlsbD0ibm9uZSI+PGxpbmUgeDE9IjQyIiB5MT0iMTgyIiB4Mj0iNDIiIHkyPSIxNjgiLz48cG9seWxpbmUgcG9pbnRzPSIzNywxNzQgNDIsMTY4IDQ3LDE3NCIvPjwvZz48L2c+CiAgPCEtLSBGcmFtZSA2OiByb2RpbGxhcyBhcnJpYmEsIHZ1ZWx2ZSBhbCBjZW50cm8gLS0+CiAgPGcgY2xhc3M9ImY2Ij48Y2lyY2xlIGN4PSIxMDAiIGN5PSIxMTYiIHI9IjEyIiBmaWxsPSIjOTRhM2I4Ii8+PGcgc3Ryb2tlLXdpZHRoPSI1IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGZpbGw9Im5vbmUiPjxsaW5lIHgxPSI4OSIgeTE9IjE5NCIgeDI9IjExMSIgeTI9IjE5NCIgc3Ryb2tlPSIjOTRhM2I4Ii8+PGxpbmUgeDE9IjEwMCIgeTE9IjE5NCIgeDI9IjEwMCIgeTI9IjEzNCIgc3Ryb2tlPSIjOTRhM2I4Ii8+PGxpbmUgeDE9Ijg2IiB5MT0iMTM4IiB4Mj0iMTE0IiB5Mj0iMTM4IiBzdHJva2U9IiM5NGEzYjgiLz48bGluZSB4MT0iODYiIHkxPSIxMzgiIHgyPSI4MiIgeTI9IjE1OCIgc3Ryb2tlPSIjNjQ3NDhiIi8+PGxpbmUgeDE9IjgyIiB5MT0iMTU4IiB4Mj0iOTYiIHkyPSIxNTAiIHN0cm9rZT0iIzY0NzQ4YiIvPjxsaW5lIHgxPSIxMTQiIHkxPSIxMzgiIHgyPSIxMTgiIHkyPSIxNTgiIHN0cm9rZT0iIzY0NzQ4YiIvPjxsaW5lIHgxPSIxMTgiIHkxPSIxNTgiIHgyPSIxMDQiIHkyPSIxNTAiIHN0cm9rZT0iIzY0NzQ4YiIvPjxsaW5lIHgxPSI4OSIgeTE9IjE5NCIgeDI9IjcyIiB5Mj0iMTUwIiBzdHJva2U9IiM5NGEzYjgiLz48bGluZSB4MT0iNzIiIHkxPSIxNTAiIHgyPSI2MiIgeTI9IjIwNSIgc3Ryb2tlPSIjOTRhM2I4Ii8+PGxpbmUgeDE9IjExMSIgeTE9IjE5NCIgeDI9IjEyOCIgeTI9IjE1MCIgc3Ryb2tlPSIjOTRhM2I4Ii8+PGxpbmUgeDE9IjEyOCIgeTE9IjE1MCIgeDI9IjEzOCIgeTI9IjIwNSIgc3Ryb2tlPSIjOTRhM2I4Ii8+PC9nPjxjaXJjbGUgY3g9IjcyIiBjeT0iMTUwIiByPSI0IiBmaWxsPSIjNjQ3NDhiIi8+PGNpcmNsZSBjeD0iMTI4IiBjeT0iMTUwIiByPSI0IiBmaWxsPSIjNjQ3NDhiIi8+PGNpcmNsZSBjeD0iODIiIGN5PSIxNTgiIHI9IjQiIGZpbGw9IiM0NzU1NjkiLz48Y2lyY2xlIGN4PSIxMTgiIGN5PSIxNTgiIHI9IjQiIGZpbGw9IiM0NzU1NjkiLz48L2c+Cjwvc3ZnPgo="
       }
     },
     {
@@ -7644,6 +7712,85 @@
       }
     },
     {
+      "key": "a3b616e6-1895-48ff-a008-d094e3b52816",
+      "hash": "12f345844e2a19",
+      "row": {
+        "name": "Broad Jump",
+        "description": "Salto horizontal a pies juntos desde parado: llevar la cadera atrás balanceando los brazos hacia atrás y saltar hacia adelante lo más lejos posible con extensión completa de cadera, rodillas y tobillos. Aterrizar con los dos pies a la vez, amortiguando con la cadera atrás.",
+        "technical_notes": "Los brazos marcan el ritmo: atrás en la carga y adelante y arriba en el despegue. Aterrizar con el pie completo, rodillas alineadas con las puntas (que no se vayan hacia adentro) y clavar la posición 1-2 segundos antes del siguiente salto. Cada salto es un esfuerzo máximo: calidad sobre cantidad, sin encadenar con rebote. También lo nombran: Standing Long Jump.",
+        "difficulty_level_id": "2c3e4b22-a93b-4350-bbcf-dc10a2d75ca0",
+        "primary_muscle_group_id": "cbe3b11a-330b-4325-bee9-fe3f1c1bd068",
+        "video_path": "https://www.youtube.com/shorts/v0yrBWA3eEs",
+        "is_compound": 1,
+        "is_active": 1,
+        "video_long_path": "https://www.youtube.com/shorts/Fhz-s_Hqo8I",
+        "image_url": "/img/exercises/broad-jump.svg",
+        "met_value": 7
+      },
+      "relations": {
+        "muscle_groups": [
+          {
+            "muscle_group_id": "00cd7dee-e996-426e-b53e-e67b037d4907",
+            "is_primary": 0
+          },
+          {
+            "muscle_group_id": "0f5aa458-f9df-45b1-98ab-219ca9ce9b44",
+            "is_primary": 0
+          },
+          {
+            "muscle_group_id": "3e742369-19b4-4ea5-9867-1c19cab4716d",
+            "is_primary": 0
+          },
+          {
+            "muscle_group_id": "68fe1106-34b1-4879-bee5-34d956f69a9b",
+            "is_primary": 0
+          },
+          {
+            "muscle_group_id": "cbe3b11a-330b-4325-bee9-fe3f1c1bd068",
+            "is_primary": 1
+          },
+          {
+            "muscle_group_id": "e28a9206-8705-43b2-941a-553a4419df00",
+            "is_primary": 0
+          }
+        ],
+        "equipment": [],
+        "section_types": [
+          {
+            "section_type_id": "36188a05-b153-4e18-bb51-8310be11c9db"
+          },
+          {
+            "section_type_id": "4e1bf46f-3437-44de-917a-d114fbcea2af"
+          },
+          {
+            "section_type_id": "b6cd3277-2183-4c8e-94ae-949c7b0f1a21"
+          }
+        ],
+        "units": [
+          {
+            "measurement_unit_id": "30943e5f-5751-47e0-971f-00ae11a56ee4",
+            "is_default": 1
+          },
+          {
+            "measurement_unit_id": "f05edee1-4c30-408d-90e8-09cc63a7e0ab",
+            "is_default": 0
+          }
+        ],
+        "tags": [
+          {
+            "tag_id": "74a09d46-0aa8-4eba-b61a-fa2f5e5ff9cf"
+          },
+          {
+            "tag_id": "b4268cb0-fb05-4664-8402-8553312e9e99"
+          }
+        ]
+      },
+      "image": {
+        "path": "/img/exercises/broad-jump.svg",
+        "dataUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMDAgMjMwIj4KICA8c3R5bGU+CiAgICAuZjF7YW5pbWF0aW9uOnNoMSA5LjFzIGxpbmVhciBpbmZpbml0ZX0uZjJ7YW5pbWF0aW9uOnNoMiA5LjFzIGxpbmVhciBpbmZpbml0ZX0uZjN7YW5pbWF0aW9uOnNoMyA5LjFzIGxpbmVhciBpbmZpbml0ZX0uZjR7YW5pbWF0aW9uOnNoNCA5LjFzIGxpbmVhciBpbmZpbml0ZX0uZjV7YW5pbWF0aW9uOnNoNSA5LjFzIGxpbmVhciBpbmZpbml0ZX0uZjZ7YW5pbWF0aW9uOnNoNiA5LjFzIGxpbmVhciBpbmZpbml0ZX0uZjd7YW5pbWF0aW9uOnNoNyA5LjFzIGxpbmVhciBpbmZpbml0ZX0KICAgIEBrZXlmcmFtZXMgc2gxezAlLDExLjQle29wYWNpdHk6MX0xNC4zJSw5Ny4xJXtvcGFjaXR5OjB9MTAwJXtvcGFjaXR5OjF9fQogICAgQGtleWZyYW1lcyBzaDJ7MCUsMTQuMyV7b3BhY2l0eTowfTE3LjElLDI1Ljcle29wYWNpdHk6MX0yOC42JSwxMDAle29wYWNpdHk6MH19CiAgICBAa2V5ZnJhbWVzIHNoM3swJSwyOC42JXtvcGFjaXR5OjB9MzEuNCUsNDAle29wYWNpdHk6MX00Mi45JSwxMDAle29wYWNpdHk6MH19CiAgICBAa2V5ZnJhbWVzIHNoNHswJSw0Mi45JXtvcGFjaXR5OjB9NDUuNyUsNTQuMyV7b3BhY2l0eToxfTU3LjElLDEwMCV7b3BhY2l0eTowfX0KICAgIEBrZXlmcmFtZXMgc2g1ezAlLDU3LjEle29wYWNpdHk6MH02MCUsNjguNiV7b3BhY2l0eToxfTcxLjQlLDEwMCV7b3BhY2l0eTowfX0KICAgIEBrZXlmcmFtZXMgc2g2ezAlLDcxLjQle29wYWNpdHk6MH03NC4zJSw4Mi45JXtvcGFjaXR5OjF9ODUuNyUsMTAwJXtvcGFjaXR5OjB9fQogICAgQGtleWZyYW1lcyBzaDd7MCUsODUuNyV7b3BhY2l0eTowfTg4LjYlLDk3LjEle29wYWNpdHk6MX0xMDAlLDEwMCV7b3BhY2l0eTowfX0KICA8L3N0eWxlPgogIDxyZWN0IHdpZHRoPSIyMDAiIGhlaWdodD0iMjMwIiBmaWxsPSIjMTExODI3IiByeD0iMTIiLz4KICA8bGluZSB4MT0iMzAiIHkxPSIyMTAiIHgyPSIxNzAiIHkyPSIyMTAiIHN0cm9rZT0iIzM3NDE1MSIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8dGV4dCB4PSIxMDAiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InVpLXNhbnMtc2VyaWYsc3lzdGVtLXVpLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iOSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzQ3NTU2OSIgbGV0dGVyLXNwYWNpbmc9IjEiPkJST0FEIEpVTVA8L3RleHQ+CiAgPGxpbmUgeDE9IjQwIiB5MT0iMjA3IiB4Mj0iNDAiIHkyPSIyMTQiIHN0cm9rZT0iI2Y1OWUwYiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48bGluZSB4MT0iMTM0IiB5MT0iMjA3IiB4Mj0iMTM0IiB5Mj0iMjE0IiBzdHJva2U9IiNmNTllMGIiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgPCEtLSBGcmFtZSAxOiBkZSBwaWUgZGV0csOhcyBkZSBsYSBtYXJjYSAtLT4KICA8ZyBjbGFzcz0iZjEiPjxjaXJjbGUgY3g9IjQ4IiBjeT0iNjgiIHI9IjEyIiBmaWxsPSIjOTRhM2I4Ii8+PGcgc3Ryb2tlLXdpZHRoPSI1IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGZpbGw9Im5vbmUiPjxsaW5lIHgxPSI0OCIgeTE9IjEyOCIgeDI9IjU3LjciIHkyPSIxNjUuOCIgc3Ryb2tlPSIjNjQ3NDhiIi8+PGxpbmUgeDE9IjU3LjciIHkxPSIxNjUuOCIgeDI9IjUwIiB5Mj0iMjA0IiBzdHJva2U9IiM2NDc0OGIiLz48bGluZSB4MT0iNTAiIHkxPSIyMDQiIHgyPSI1OCIgeTI9IjIwNCIgc3Ryb2tlPSIjNjQ3NDhiIi8+PGxpbmUgeDE9IjQ4IiB5MT0iODIiIHgyPSIzOS4zIiB5Mj0iMTA1LjUiIHN0cm9rZT0iIzY0NzQ4YiIvPjxsaW5lIHgxPSIzOS4zIiB5MT0iMTA1LjUiIHgyPSI0NC43IiB5Mj0iMTI5LjkiIHN0cm9rZT0iIzY0NzQ4YiIvPjxsaW5lIHgxPSI0OCIgeTE9IjEyOCIgeDI9IjQ4IiB5Mj0iNzgiIHN0cm9rZT0iIzk0YTNiOCIvPjxsaW5lIHgxPSI0OCIgeTE9IjEyOCIgeDI9IjU1LjciIHkyPSIxNjYuMiIgc3Ryb2tlPSIjOTRhM2I4Ii8+PGxpbmUgeDE9IjU1LjciIHkxPSIxNjYuMiIgeDI9IjQ2IiB5Mj0iMjA0IiBzdHJva2U9IiM5NGEzYjgiLz48bGluZSB4MT0iNDYiIHkxPSIyMDQiIHgyPSI1NCIgeTI9IjIwNCIgc3Ryb2tlPSIjOTRhM2I4Ii8+PGxpbmUgeDE9IjQ4IiB5MT0iODIiIHgyPSI0NC40IiB5Mj0iMTA2LjciIHN0cm9rZT0iIzk0YTNiOCIvPjxsaW5lIHgxPSI0NC40IiB5MT0iMTA2LjciIHgyPSI1NC43IiB5Mj0iMTI5LjUiIHN0cm9rZT0iIzk0YTNiOCIvPjwvZz48Y2lyY2xlIGN4PSI1Ny43IiBjeT0iMTY1LjgiIHI9IjQiIGZpbGw9IiM0NzU1NjkiLz48Y2lyY2xlIGN4PSIzOS4zIiBjeT0iMTA1LjUiIHI9IjQiIGZpbGw9IiM0NzU1NjkiLz48Y2lyY2xlIGN4PSI1NS43IiBjeT0iMTY2LjIiIHI9IjQiIGZpbGw9IiM2NDc0OGIiLz48Y2lyY2xlIGN4PSI0NC40IiBjeT0iMTA2LjciIHI9IjQiIGZpbGw9IiM2NDc0OGIiLz48L2c+CiAgPCEtLSBGcmFtZSAyOiBjYXJnYTogY2FkZXJhIGF0csOhcywgYnJhem9zIGF0csOhcyAtLT4KICA8ZyBjbGFzcz0iZjIiPjxjaXJjbGUgY3g9IjgwLjYiIGN5PSIxMTcuOSIgcj0iMTIiIGZpbGw9IiM5NGEzYjgiLz48ZyBzdHJva2Utd2lkdGg9IjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZmlsbD0ibm9uZSI+PGxpbmUgeDE9IjM2IiB5MT0iMTU4IiB4Mj0iNzIuNCIgeTI9IjE3Mi4xIiBzdHJva2U9IiM2NDc0OGIiLz48bGluZSB4MT0iNzIuNCIgeTE9IjE3Mi4xIiB4Mj0iNTAiIHkyPSIyMDQiIHN0cm9rZT0iIzY0NzQ4YiIvPjxsaW5lIHgxPSI1MCIgeTE9IjIwNCIgeDI9IjU4IiB5Mj0iMjA0IiBzdHJva2U9IiM2NDc0OGIiLz48bGluZSB4MT0iNzAuMiIgeTE9IjEyNy4yIiB4Mj0iNDUuOSIgeTI9IjEzMy4yIiBzdHJva2U9IiM2NDc0OGIiLz48bGluZSB4MT0iNDUuOSIgeTE9IjEzMy4yIiB4Mj0iMjguNiIgeTI9IjE1MS4yIiBzdHJva2U9IiM2NDc0OGIiLz48bGluZSB4MT0iMzYiIHkxPSIxNTgiIHgyPSI3My4yIiB5Mj0iMTI0LjUiIHN0cm9rZT0iIzk0YTNiOCIvPjxsaW5lIHgxPSIzNiIgeTE9IjE1OCIgeDI9IjcxLjQiIHkyPSIxNzQuNCIgc3Ryb2tlPSIjOTRhM2I4Ii8+PGxpbmUgeDE9IjcxLjQiIHkxPSIxNzQuNCIgeDI9IjQ2IiB5Mj0iMjA0IiBzdHJva2U9IiM5NGEzYjgiLz48bGluZSB4MT0iNDYiIHkxPSIyMDQiIHgyPSI1NCIgeTI9IjIwNCIgc3Ryb2tlPSIjOTRhM2I4Ii8+PGxpbmUgeDE9IjcwLjIiIHkxPSIxMjcuMiIgeDI9IjQ1LjIiIHkyPSIxMjguOSIgc3Ryb2tlPSIjOTRhM2I4Ii8+PGxpbmUgeDE9IjQ1LjIiIHkxPSIxMjguOSIgeDI9IjI1LjEiIHkyPSIxNDMuNiIgc3Ryb2tlPSIjOTRhM2I4Ii8+PC9nPjxjaXJjbGUgY3g9IjcyLjQiIGN5PSIxNzIuMSIgcj0iNCIgZmlsbD0iIzQ3NTU2OSIvPjxjaXJjbGUgY3g9IjQ1LjkiIGN5PSIxMzMuMiIgcj0iNCIgZmlsbD0iIzQ3NTU2OSIvPjxjaXJjbGUgY3g9IjcxLjQiIGN5PSIxNzQuNCIgcj0iNCIgZmlsbD0iIzY0NzQ4YiIvPjxjaXJjbGUgY3g9IjQ1LjIiIGN5PSIxMjguOSIgcj0iNCIgZmlsbD0iIzY0NzQ4YiIvPjwvZz4KICA8IS0tIEZyYW1lIDM6IGRlc3BlZ3VlOiBleHRlbnNpw7NuIHRvdGFsLCBicmF6b3MgYWRlbGFudGUgLS0+CiAgPGcgY2xhc3M9ImYzIj48Y2lyY2xlIGN4PSIxMDguOSIgY3k9Ijk4LjciIHI9IjEyIiBmaWxsPSIjOTRhM2I4Ii8+PGcgc3Ryb2tlLXdpZHRoPSI1IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGZpbGw9Im5vbmUiPjxsaW5lIHgxPSI3MiIgeTE9IjE0NiIgeDI9Ijg4LjkiIHkyPSIxODEuMSIgc3Ryb2tlPSIjNjQ3NDhiIi8+PGxpbmUgeDE9Ijg4LjkiIHkxPSIxODEuMSIgeDI9IjU2IiB5Mj0iMjAyIiBzdHJva2U9IiM2NDc0OGIiLz48bGluZSB4MT0iNTYiIHkxPSIyMDIiIHgyPSI2MiIgeTI9IjIwNCIgc3Ryb2tlPSIjNjQ3NDhiIi8+PGxpbmUgeDE9IjEwMC4zIiB5MT0iMTA5LjgiIHgyPSIxMjQuOCIgeTI9IjEwNC43IiBzdHJva2U9IiM2NDc0OGIiLz48bGluZSB4MT0iMTI0LjgiIHkxPSIxMDQuNyIgeDI9IjE0Mi43IiB5Mj0iODcuMiIgc3Ryb2tlPSIjNjQ3NDhiIi8+PGxpbmUgeDE9IjcyIiB5MT0iMTQ2IiB4Mj0iMTAyLjgiIHkyPSIxMDYuNiIgc3Ryb2tlPSIjOTRhM2I4Ii8+PGxpbmUgeDE9IjcyIiB5MT0iMTQ2IiB4Mj0iODUuOCIgeTI9IjE4Mi41IiBzdHJva2U9IiM5NGEzYjgiLz48bGluZSB4MT0iODUuOCIgeTE9IjE4Mi41IiB4Mj0iNTIiIHkyPSIyMDIiIHN0cm9rZT0iIzk0YTNiOCIvPjxsaW5lIHgxPSI1MiIgeTE9IjIwMiIgeDI9IjU4IiB5Mj0iMjA0IiBzdHJva2U9IiM5NGEzYjgiLz48bGluZSB4MT0iMTAwLjMiIHkxPSIxMDkuOCIgeDI9IjEyNCIgeTI9IjEwMS43IiBzdHJva2U9IiM5NGEzYjgiLz48bGluZSB4MT0iMTI0IiB5MT0iMTAxLjciIHgyPSIxMzkuNiIgeTI9IjgyLjIiIHN0cm9rZT0iIzk0YTNiOCIvPjwvZz48Y2lyY2xlIGN4PSI4OC45IiBjeT0iMTgxLjEiIHI9IjQiIGZpbGw9IiM0NzU1NjkiLz48Y2lyY2xlIGN4PSIxMjQuOCIgY3k9IjEwNC43IiByPSI0IiBmaWxsPSIjNDc1NTY5Ii8+PGNpcmNsZSBjeD0iODUuOCIgY3k9IjE4Mi41IiByPSI0IiBmaWxsPSIjNjQ3NDhiIi8+PGNpcmNsZSBjeD0iMTI0IiBjeT0iMTAxLjciIHI9IjQiIGZpbGw9IiM2NDc0OGIiLz48L2c+CiAgPCEtLSBGcmFtZSA0OiB2dWVsbzogcm9kaWxsYXMgYWwgcGVjaG8gLS0+CiAgPGcgY2xhc3M9ImY0Ij48Y2lyY2xlIGN4PSIxMjAuNSIgY3k9IjQ2LjQiIHI9IjEyIiBmaWxsPSIjOTRhM2I4Ii8+PGcgc3Ryb2tlLXdpZHRoPSI1IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGZpbGw9Im5vbmUiPjxsaW5lIHgxPSI5OCIgeTE9IjEwMiIgeDI9IjEzMS4zIiB5Mj0iMTIyLjMiIHN0cm9rZT0iIzY0NzQ4YiIvPjxsaW5lIHgxPSIxMzEuMyIgeTE9IjEyMi4zIiB4Mj0iMTAyIiB5Mj0iMTQ4IiBzdHJva2U9IiM2NDc0OGIiLz48bGluZSB4MT0iMTAyIiB5MT0iMTQ4IiB4Mj0iMTEwIiB5Mj0iMTQ4IiBzdHJva2U9IiM2NDc0OGIiLz48bGluZSB4MT0iMTE1LjIiIHkxPSI1OS4zIiB4Mj0iMTM5LjUiIHkyPSI2NS41IiBzdHJva2U9IiM2NDc0OGIiLz48bGluZSB4MT0iMTM5LjUiIHkxPSI2NS41IiB4Mj0iMTYzLjIiIHkyPSI1Ny43IiBzdHJva2U9IiM2NDc0OGIiLz48bGluZSB4MT0iOTgiIHkxPSIxMDIiIHgyPSIxMTYuNyIgeTI9IjU1LjYiIHN0cm9rZT0iIzk0YTNiOCIvPjxsaW5lIHgxPSI5OCIgeTE9IjEwMiIgeDI9IjEzMC4yIiB5Mj0iMTI0IiBzdHJva2U9IiM5NGEzYjgiLz48bGluZSB4MT0iMTMwLjIiIHkxPSIxMjQiIHgyPSI5OCIgeTI9IjE0NiIgc3Ryb2tlPSIjOTRhM2I4Ii8+PGxpbmUgeDE9Ijk4IiB5MT0iMTQ2IiB4Mj0iMTA2IiB5Mj0iMTQ2IiBzdHJva2U9IiM5NGEzYjgiLz48bGluZSB4MT0iMTE1LjIiIHkxPSI1OS4zIiB4Mj0iMTQwLjEiIHkyPSI2Mi4xIiBzdHJva2U9IiM5NGEzYjgiLz48bGluZSB4MT0iMTQwLjEiIHkxPSI2Mi4xIiB4Mj0iMTYyLjUiIHkyPSI1MSIgc3Ryb2tlPSIjOTRhM2I4Ii8+PC9nPjxjaXJjbGUgY3g9IjEzMS4zIiBjeT0iMTIyLjMiIHI9IjQiIGZpbGw9IiM0NzU1NjkiLz48Y2lyY2xlIGN4PSIxMzkuNSIgY3k9IjY1LjUiIHI9IjQiIGZpbGw9IiM0NzU1NjkiLz48Y2lyY2xlIGN4PSIxMzAuMiIgY3k9IjEyNCIgcj0iNCIgZmlsbD0iIzY0NzQ4YiIvPjxjaXJjbGUgY3g9IjE0MC4xIiBjeT0iNjIuMSIgcj0iNCIgZmlsbD0iIzY0NzQ4YiIvPjwvZz4KICA8IS0tIEZyYW1lIDU6IGF0ZXJyaXphamU6IGFtb3J0aWd1YSBjb24gY2FkZXJhIHkgcm9kaWxsYXMgLS0+CiAgPGcgY2xhc3M9ImY1Ij48Y2lyY2xlIGN4PSIxNTYuMSIgY3k9IjEyMS40IiByPSIxMiIgZmlsbD0iIzk0YTNiOCIvPjxnIHN0cm9rZS13aWR0aD0iNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBmaWxsPSJub25lIj48bGluZSB4MT0iMTE2IiB5MT0iMTY2IiB4Mj0iMTU1IiB5Mj0iMTY3LjIiIHN0cm9rZT0iIzY0NzQ4YiIvPjxsaW5lIHgxPSIxNTUiIHkxPSIxNjcuMiIgeDI9IjE0MiIgeTI9IjIwNCIgc3Ryb2tlPSIjNjQ3NDhiIi8+PGxpbmUgeDE9IjE0MiIgeTE9IjIwNCIgeDI9IjE1MCIgeTI9IjIwNCIgc3Ryb2tlPSIjNjQ3NDhiIi8+PGxpbmUgeDE9IjE0Ni44IiB5MT0iMTMxLjgiIHgyPSIxNjQuNyIgeTI9IjE0OS4zIiBzdHJva2U9IiM2NDc0OGIiLz48bGluZSB4MT0iMTY0LjciIHkxPSIxNDkuMyIgeDI9IjE4OS4yIiB5Mj0iMTU0LjMiIHN0cm9rZT0iIzY0NzQ4YiIvPjxsaW5lIHgxPSIxMTYiIHkxPSIxNjYiIHgyPSIxNDkuNSIgeTI9IjEyOC44IiBzdHJva2U9IiM5NGEzYjgiLz48bGluZSB4MT0iMTE2IiB5MT0iMTY2IiB4Mj0iMTU0LjkiIHkyPSIxNjguOCIgc3Ryb2tlPSIjOTRhM2I4Ii8+PGxpbmUgeDE9IjE1NC45IiB5MT0iMTY4LjgiIHgyPSIxMzgiIHkyPSIyMDQiIHN0cm9rZT0iIzk0YTNiOCIvPjxsaW5lIHgxPSIxMzgiIHkxPSIyMDQiIHgyPSIxNDYiIHkyPSIyMDQiIHN0cm9rZT0iIzk0YTNiOCIvPjxsaW5lIHgxPSIxNDYuOCIgeTE9IjEzMS44IiB4Mj0iMTY2LjkiIHkyPSIxNDYuNiIgc3Ryb2tlPSIjOTRhM2I4Ii8+PGxpbmUgeDE9IjE2Ni45IiB5MT0iMTQ2LjYiIHgyPSIxOTEuOSIgeTI9IjE0OC4yIiBzdHJva2U9IiM5NGEzYjgiLz48L2c+PGNpcmNsZSBjeD0iMTU1IiBjeT0iMTY3LjIiIHI9IjQiIGZpbGw9IiM0NzU1NjkiLz48Y2lyY2xlIGN4PSIxNjQuNyIgY3k9IjE0OS4zIiByPSI0IiBmaWxsPSIjNDc1NTY5Ii8+PGNpcmNsZSBjeD0iMTU0LjkiIGN5PSIxNjguOCIgcj0iNCIgZmlsbD0iIzY0NzQ4YiIvPjxjaXJjbGUgY3g9IjE2Ni45IiBjeT0iMTQ2LjYiIHI9IjQiIGZpbGw9IiM2NDc0OGIiLz48L2c+CiAgPCEtLSBGcmFtZSA2OiBjbGF2YSBlbCBhdGVycml6YWplIChzdGljaykgLS0+CiAgPGcgY2xhc3M9ImY2Ij48Y2lyY2xlIGN4PSIxNTIiIGN5PSIxMDQiIHI9IjEyIiBmaWxsPSIjOTRhM2I4Ii8+PGcgc3Ryb2tlLXdpZHRoPSI1IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGZpbGw9Im5vbmUiPjxsaW5lIHgxPSIxMjIiIHkxPSIxNTYiIHgyPSIxNTguOCIgeTI9IjE2OC44IiBzdHJva2U9IiM2NDc0OGIiLz48bGluZSB4MT0iMTU4LjgiIHkxPSIxNjguOCIgeDI9IjE0MiIgeTI9IjIwNCIgc3Ryb2tlPSIjNjQ3NDhiIi8+PGxpbmUgeDE9IjE0MiIgeTE9IjIwNCIgeDI9IjE1MCIgeTI9IjIwNCIgc3Ryb2tlPSIjNjQ3NDhiIi8+PGxpbmUgeDE9IjE0NSIgeTE9IjExNi4yIiB4Mj0iMTY1LjciIHkyPSIxMzAuMiIgc3Ryb2tlPSIjNjQ3NDhiIi8+PGxpbmUgeDE9IjE2NS43IiB5MT0iMTMwLjIiIHgyPSIxOTAuNyIgeTI9IjEzMSIgc3Ryb2tlPSIjNjQ3NDhiIi8+PGxpbmUgeDE9IjEyMiIgeTE9IjE1NiIgeDI9IjE0NyIgeTI9IjExMi43IiBzdHJva2U9IiM5NGEzYjgiLz48bGluZSB4MT0iMTIyIiB5MT0iMTU2IiB4Mj0iMTU4LjIiIHkyPSIxNzAuNiIgc3Ryb2tlPSIjOTRhM2I4Ii8+PGxpbmUgeDE9IjE1OC4yIiB5MT0iMTcwLjYiIHgyPSIxMzgiIHkyPSIyMDQiIHN0cm9rZT0iIzk0YTNiOCIvPjxsaW5lIHgxPSIxMzgiIHkxPSIyMDQiIHgyPSIxNDYiIHkyPSIyMDQiIHN0cm9rZT0iIzk0YTNiOCIvPjxsaW5lIHgxPSIxNDUiIHkxPSIxMTYuMiIgeDI9IjE2Ny40IiB5Mj0iMTI3LjIiIHN0cm9rZT0iIzk0YTNiOCIvPjxsaW5lIHgxPSIxNjcuNCIgeTE9IjEyNy4yIiB4Mj0iMTkyLjMiIHkyPSIxMjQuNSIgc3Ryb2tlPSIjOTRhM2I4Ii8+PC9nPjxjaXJjbGUgY3g9IjE1OC44IiBjeT0iMTY4LjgiIHI9IjQiIGZpbGw9IiM0NzU1NjkiLz48Y2lyY2xlIGN4PSIxNjUuNyIgY3k9IjEzMC4yIiByPSI0IiBmaWxsPSIjNDc1NTY5Ii8+PGNpcmNsZSBjeD0iMTU4LjIiIGN5PSIxNzAuNiIgcj0iNCIgZmlsbD0iIzY0NzQ4YiIvPjxjaXJjbGUgY3g9IjE2Ny40IiBjeT0iMTI3LjIiIHI9IjQiIGZpbGw9IiM2NDc0OGIiLz48L2c+CiAgPCEtLSBGcmFtZSA3OiBkZSBwaWUgZW4gbGEgbWFyY2EgZGUgbGxlZ2FkYSAtLT4KICA8ZyBjbGFzcz0iZjciPjxjaXJjbGUgY3g9IjE0MCIgY3k9IjY4IiByPSIxMiIgZmlsbD0iIzk0YTNiOCIvPjxnIHN0cm9rZS13aWR0aD0iNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBmaWxsPSJub25lIj48bGluZSB4MT0iMTQwIiB5MT0iMTI4IiB4Mj0iMTQ5LjciIHkyPSIxNjUuOCIgc3Ryb2tlPSIjNjQ3NDhiIi8+PGxpbmUgeDE9IjE0OS43IiB5MT0iMTY1LjgiIHgyPSIxNDIiIHkyPSIyMDQiIHN0cm9rZT0iIzY0NzQ4YiIvPjxsaW5lIHgxPSIxNDIiIHkxPSIyMDQiIHgyPSIxNTAiIHkyPSIyMDQiIHN0cm9rZT0iIzY0NzQ4YiIvPjxsaW5lIHgxPSIxNDAiIHkxPSI4MiIgeDI9IjEzMS4zIiB5Mj0iMTA1LjUiIHN0cm9rZT0iIzY0NzQ4YiIvPjxsaW5lIHgxPSIxMzEuMyIgeTE9IjEwNS41IiB4Mj0iMTM2LjciIHkyPSIxMjkuOSIgc3Ryb2tlPSIjNjQ3NDhiIi8+PGxpbmUgeDE9IjE0MCIgeTE9IjEyOCIgeDI9IjE0MCIgeTI9Ijc4IiBzdHJva2U9IiM5NGEzYjgiLz48bGluZSB4MT0iMTQwIiB5MT0iMTI4IiB4Mj0iMTQ3LjciIHkyPSIxNjYuMiIgc3Ryb2tlPSIjOTRhM2I4Ii8+PGxpbmUgeDE9IjE0Ny43IiB5MT0iMTY2LjIiIHgyPSIxMzgiIHkyPSIyMDQiIHN0cm9rZT0iIzk0YTNiOCIvPjxsaW5lIHgxPSIxMzgiIHkxPSIyMDQiIHgyPSIxNDYiIHkyPSIyMDQiIHN0cm9rZT0iIzk0YTNiOCIvPjxsaW5lIHgxPSIxNDAiIHkxPSI4MiIgeDI9IjEzNi40IiB5Mj0iMTA2LjciIHN0cm9rZT0iIzk0YTNiOCIvPjxsaW5lIHgxPSIxMzYuNCIgeTE9IjEwNi43IiB4Mj0iMTQ2LjciIHkyPSIxMjkuNSIgc3Ryb2tlPSIjOTRhM2I4Ii8+PC9nPjxjaXJjbGUgY3g9IjE0OS43IiBjeT0iMTY1LjgiIHI9IjQiIGZpbGw9IiM0NzU1NjkiLz48Y2lyY2xlIGN4PSIxMzEuMyIgY3k9IjEwNS41IiByPSI0IiBmaWxsPSIjNDc1NTY5Ii8+PGNpcmNsZSBjeD0iMTQ3LjciIGN5PSIxNjYuMiIgcj0iNCIgZmlsbD0iIzY0NzQ4YiIvPjxjaXJjbGUgY3g9IjEzNi40IiBjeT0iMTA2LjciIHI9IjQiIGZpbGw9IiM2NDc0OGIiLz48L2c+Cjwvc3ZnPgo="
+      }
+    },
+    {
       "key": "b945385a-b345-425f-9ccb-5362391849af",
       "hash": "129fbd37a28a28",
       "row": {
@@ -8684,7 +8831,7 @@
     },
     {
       "key": "7e76b3c3-4769-4dbf-af7d-67a9cec4d75d",
-      "hash": "18e00ff9287ba4",
+      "hash": "1c1e39f5c4910f",
       "row": {
         "name": "Cossack Squat",
         "description": "Desde posición de pie con pies bien abiertos (más que el ancho de hombros), bajar el peso del cuerpo hacia un lado flexionando esa rodilla hasta llegar lo más abajo posible, mientras la otra pierna queda completamente extendida en el suelo. Los brazos se extienden al frente como contrapeso. Alternar lados.",
@@ -8703,6 +8850,10 @@
           {
             "muscle_group_id": "0f5aa458-f9df-45b1-98ab-219ca9ce9b44",
             "is_primary": 1
+          },
+          {
+            "muscle_group_id": "604cb2e3-7b01-467d-87c7-b1321db9364c",
+            "is_primary": 0
           },
           {
             "muscle_group_id": "68fe1106-34b1-4879-bee5-34d956f69a9b",
@@ -20119,13 +20270,13 @@
     },
     {
       "key": "873296c8-7126-423e-b1d3-a0d38a401b89",
-      "hash": "1e6e641645ca02",
+      "hash": "08418bfb0f2348",
       "row": {
         "name": "Single-Leg Dumbbell Romanian Deadlift",
         "description": "Peso muerto rumano a una pierna sosteniendo mancuerna. Con la pierna de apoyo levemente flexionada, hacer bisagra de cadera bajando el torso mientras la pierna libre se eleva atrás; volver a la posición de pie.",
         "technical_notes": "Cadera y hombros nivelados. Espalda neutra. Controlar el equilibrio; rango según movilidad. Trabajar ambos lados.",
         "difficulty_level_id": "2c3e4b22-a93b-4350-bbcf-dc10a2d75ca0",
-        "primary_muscle_group_id": "d87faa6d-fb56-4943-89b8-ba2638129a52",
+        "primary_muscle_group_id": "cbe3b11a-330b-4325-bee9-fe3f1c1bd068",
         "video_path": "https://www.youtube.com/shorts/s32cCgmRV3I",
         "is_compound": 1,
         "is_active": 1,
@@ -20136,16 +20287,28 @@
       "relations": {
         "muscle_groups": [
           {
-            "muscle_group_id": "0fd5f10e-494b-42a6-90c5-567420d50465",
+            "muscle_group_id": "27cfdc9f-db0d-4172-a3e9-20bf78710e8f",
             "is_primary": 0
           },
           {
-            "muscle_group_id": "533bcd8f-1764-4c63-a623-059a646cf6e9",
+            "muscle_group_id": "68fe1106-34b1-4879-bee5-34d956f69a9b",
             "is_primary": 0
           },
           {
-            "muscle_group_id": "d87faa6d-fb56-4943-89b8-ba2638129a52",
+            "muscle_group_id": "6d6af2af-8f29-42ea-bcfe-8ddcff28472b",
+            "is_primary": 0
+          },
+          {
+            "muscle_group_id": "9ebc9099-6c5f-4841-8c79-0e63d89e5d14",
+            "is_primary": 0
+          },
+          {
+            "muscle_group_id": "cbe3b11a-330b-4325-bee9-fe3f1c1bd068",
             "is_primary": 1
+          },
+          {
+            "muscle_group_id": "d56158d8-ea6e-438f-afd4-c7d467f6f926",
+            "is_primary": 0
           }
         ],
         "equipment": [
@@ -22370,7 +22533,7 @@
     },
     {
       "key": "8fec8303-b605-4bcd-93c8-305101b1e245",
-      "hash": "0a453a777a55c9",
+      "hash": "040d5be25df581",
       "row": {
         "name": "Superband Shoulder Dislocates",
         "description": null,
@@ -22396,7 +22559,7 @@
           },
           {
             "muscle_group_id": "ace576f8-aafa-46b7-a50f-7c1b3f3cf625",
-            "is_primary": 1
+            "is_primary": 0
           },
           {
             "muscle_group_id": "ae2383aa-edf1-45a2-95d3-b187a2c8f663",
@@ -22404,7 +22567,7 @@
           },
           {
             "muscle_group_id": "ef87c973-9379-4a66-8012-1f498644cb58",
-            "is_primary": 1
+            "is_primary": 0
           }
         ],
         "equipment": [
