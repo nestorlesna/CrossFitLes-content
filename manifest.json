@@ -1,9 +1,9 @@
 {
   "app": "FitLesUY Session Tracker",
   "format": 1,
-  "contentVersion": 20,
-  "publishedAt": "2026-12-09 23:41:47",
-  "contentHash": "1f0643c03f6073",
+  "contentVersion": 21,
+  "publishedAt": "2026-12-16 13:45:14",
+  "contentHash": "07e69365ab0f72",
   "counts": {
     "exercises": 355,
     "classes": 84,
@@ -13,7 +13,7 @@
   "files": [
     {
       "path": "content/content.json",
-      "size": 3413920
+      "size": 3424611
     }
   ],
   "classKeys": [
@@ -24,7 +24,6 @@
     "a78cbe00-2c31-4562-ad37-dd2ad72d358b",
     "fec16707-7e5d-4652-9c2f-179889077364",
     "839b6f53-9865-4884-b379-735bbc2e9cce",
-    "9bdf7bbc-453f-4009-b27f-6e2e7b9a163e",
     "69d3705f-4b70-4a17-87bc-d40edffc5893",
     "9747eb9d-ccab-466b-81bb-9d15f7a241d2",
     "b5212469-16af-4b2a-aba5-e5154861e917",
@@ -67,14 +66,15 @@
     "acae59c6-8504-4c1c-a596-3410dc1aefda",
     "8cdba3b6-a4c2-4157-b9d4-de154b333520",
     "47591aed-6a27-4d82-a4d2-de5e2630c8ea",
+    "f2006a87-8297-437d-adf0-a47c5b1c6209",
+    "1d145adf-11c5-4924-9d61-23a68ab449f4",
+    "9a2c22e7-ec59-4657-afc6-c5c2320b936a",
+    "9bdf7bbc-453f-4009-b27f-6e2e7b9a163e",
     "71d39ca4-7fc4-431e-93f2-479b5a018253",
     "0112f96b-19d6-40dc-bcd2-b334d065fc8e",
     "81a2a5fd-562c-419b-a303-893f53b3972d",
     "c08e164a-61f0-430f-a96a-4eba2244e5d5",
     "1b065541-8ae0-414a-a483-9b9f769d7fa4",
-    "f2006a87-8297-437d-adf0-a47c5b1c6209",
-    "1d145adf-11c5-4924-9d61-23a68ab449f4",
-    "9a2c22e7-ec59-4657-afc6-c5c2320b936a",
     "adef1667-dbfc-4c3f-9912-6ff9e50f43e0",
     "374ac778-4ceb-44d4-be7e-00b61ffcfa74",
     "7e92db93-0705-4ff5-acb9-557253e84c5d",
