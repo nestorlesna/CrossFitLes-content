@@ -1,11 +1,11 @@
 {
   "app": "FitLesUY Session Tracker",
   "format": 1,
-  "contentVersion": 14,
-  "publishedAt": "2026-12-17 15:29:50",
-  "contentHash": "0c1f12710ab07f",
+  "contentVersion": 15,
+  "publishedAt": "2026-12-18 08:53:22",
+  "contentHash": "0ea01ea8ece40d",
   "counts": {
-    "exercises": 357,
+    "exercises": 681,
     "classes": 141,
     "plans": 0,
     "challenges": 9
@@ -13,7 +13,7 @@
   "files": [
     {
       "path": "content/content.mio.json",
-      "size": 6308570
+      "size": 12392254
     }
   ],
   "classKeys": [
