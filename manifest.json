@@ -1,9 +1,9 @@
 {
   "app": "FitLesUY Session Tracker",
   "format": 1,
-  "contentVersion": 26,
-  "publishedAt": "2026-12-22 16:33:15",
-  "contentHash": "158c2c106d2140",
+  "contentVersion": 27,
+  "publishedAt": "2026-12-22 21:31:33",
+  "contentHash": "1a270e69ddfd67",
   "counts": {
     "exercises": 704,
     "classes": 84,
@@ -13,7 +13,7 @@
   "files": [
     {
       "path": "content/content.json",
-      "size": 8272344
+      "size": 8272961
     }
   ],
   "classKeys": [
